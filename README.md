@@ -28,7 +28,4 @@ This project is built from scratch, but the following public projects informed t
 - [toxikmango/Ongeki-Lever](https://github.com/toxikmango/Ongeki-Lever): printable lever design.
 - [defvs/minigeki](https://github.com/defvs/minigeki): compact build on RP2040.
 
-Check each project's license before reusing any of its files.
-
 ## License
-Not chosen yet. Decide before accepting contributions (e.g. MIT for firmware, CERN-OHL or CC BY-SA for hardware).
